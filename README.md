@@ -41,8 +41,8 @@ This project analyzes Rwanda's tourism-related statistical data to understand vi
 | Rwanda Tourism.twbx | Packaged Tableau workbook |
 | Rwanda Tourism Dashboard.png | Dashboard preview |
 
-## Author
+## How to View the Dashboard
 
-**Saira Susan Kurien**
-
-[GitHub Profile](https://github.com/sairasusankurien-flo)
+1. Download `Rwanda Tourism.twbx` from the Project Files section.
+2. Open the downloaded file using Tableau Desktop.
+3. Explore the interactive dashboards and visualizations.
